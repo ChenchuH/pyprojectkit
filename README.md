@@ -18,3 +18,9 @@ my_project/
 └── .venv/
 
 ```
+
+```
+pip uninstall pyprojectkit -y
+
+pip install -e .
+```
