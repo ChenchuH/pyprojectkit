@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyprojectkit"
+version = "0.1.0"
+description = "CLI tool for creating projects"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+{ name = "Chenchu Hemanth Yakasiri Saravanan", email = "ynchenchuh@icloud.com" }]
+dependencies = ["typer>=0.12"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pyprojectkit"]
+
+[project.scripts]
+pyprojectkit = "pyprojectkit.main:app"

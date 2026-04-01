@@ -1,1 +1,3 @@
 .venv
+src/pyprojectkit/__pycache__
+src/pyprojectkit/helpers/__pycache__
